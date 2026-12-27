@@ -1,0 +1,34 @@
+{
+ "store_nights": 896,
+ "orders_per_store_night": 32.74888392857143,
+ "breakeven_orders_per_store_night": 47.21859240663862,
+ "night_total_margin": -631513.4295999999,
+ "night_margin": -21.521774515216574,
+ "day_margin": 97.17427785265579,
+ "night_margin_after_refunds": -34.43791396926013,
+ "night_promise": 15.0,
+ "night_delivery_min": 12.51439866407661,
+ "day_margin_after_refunds": 86.75904371844331,
+ "day_promise": 10.0,
+ "day_delivery_min": 9.121946489545168,
+ "users_control": 20902,
+ "users_free": 21098,
+ "srm_p": 0.33887923920748797,
+ "city_balance_p": 0.4924894781041237,
+ "novelty_slope": -0.0033746596603886044,
+ "novelty_p": 5.3676753137529874e-14,
+ "novelty_ci": [
+  -0.004253899145466727,
+  -0.0024954201753104813
+ ],
+ "forecast_model": "weekday + trend",
+ "forecast_mape": {
+  "weekday only": 5.995257575030187,
+  "weekday + trend": 5.448811267325335
+ },
+ "scenario_total_8wk": -368265.5253851308,
+ "within_10_min": {
+  "night": 28.35088436765157,
+  "day": 66.58401612378188
+ }
+}

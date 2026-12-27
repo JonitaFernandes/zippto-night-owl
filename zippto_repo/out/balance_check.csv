@@ -1,0 +1,5 @@
+metric,control,free,diff,ci_low,ci_high,lift_pct,p
+pre-launch orders per user,3.4141,3.4076,-0.0065,-0.0648,0.0517,-0.1918,0.8257
+pre-launch GMV per user,1972.9106,1961.7794,-11.1312,-46.1879,23.9255,-0.5642,0.5337
+pre-launch margin per user,333.5692,331.3982,-2.171,-8.2573,3.9153,-0.6508,0.4845
+pre-launch AOV,577.8675,575.7114,-2.156,-5.0043,0.6922,-0.3731,0.1379
